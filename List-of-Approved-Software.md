@@ -10,9 +10,10 @@ There is not a problem statement as such.
 
 It would be helpful to try to write one that is concise and if resolved the user areas would be satisfy.
 
-Here are bad-first-drafts:
+Here are _bad-first-drafts_:
 
-* Do not have a display page where approved software and prohibited software are listed.
+* Do not have a display page where approved software and prohibited software are listed so that employees can tell what is approved or prohibited.
+
 
 ## Location
 
