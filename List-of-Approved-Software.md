@@ -12,7 +12,7 @@ It would be helpful to try to write one that is concise and if resolved the user
 
 Here are bad-first-drafts:
 
-# Do not have a display page where approved software and prohibited software are listed.
+* Do not have a display page where approved software and prohibited software are listed.
 
 ## Location
 
